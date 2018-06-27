@@ -10,3 +10,12 @@ Confirmed to work with the following gcc versions:
 
 * gcc (Ubuntu 4.4.3-4ubuntu5) 4.4.3 [i386+amd64]
 * gcc (Ubuntu 4.4.1-4ubuntu9) 4.4.1 [amd64]
+
+## Prerequisites
+* gcc & g++
+* make
+* patch
+* git
+* wget
+* libucl-dev (for ps2-packer)
+* zlib1g-dev (for ps2-packer)
