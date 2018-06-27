@@ -1,5 +1,15 @@
 # PS2 Toolchain
 
+The PS2 Toolchain is a collection of tools, meant for the creation of software for the Sony PlayStation 2 console. It will build and install these components:
+* Binutils
+* GCC
+* Newlib (C++ library for the EE)
+* PS2SDK (Homebrew SDK for the IOP and EE)
+* ps2link
+
+For the convenience of the developer, a script is provided to automate the building and installation of these components. However, it is not always a requirement to rebuild all components, just to update one part (e.g. the PS2SDK).
+
+## Building
 You can build and install the PS2 toolchain this way:
 
     $ git clone git://github.com/ps2dev/ps2toolchain.git
